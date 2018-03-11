@@ -15,3 +15,6 @@ A page of randomness and an attempt to declutter my mind...
 [Wiring Your Z Stepper Motors in Series](https://www.instructables.com/id/Wiring-Your-Z-Stepper-Motors-in-Series/)
 
 [Drakon Extruder](https://github.com/AxMod3DPrint/Drakon-Extruder)
+
+# Electronics
+[2x HP server PS for 24V](http://www.tjinguytech.com/my-projects/diy-24v-47a)
