@@ -11,10 +11,21 @@ A page of randomness and an attempt to declutter my mind...
 
 [Using D7 as extruder fan on MKS_BASE](https://github.com/MarlinFirmware/Marlin/issues/8734)
 
+[Enabling Dual Thermistor Support in Marlin](http://jheadnozzle.blogspot.com.au/2013/11/enabling-dual-thermistor-support-in.html)
+
+
 # Hardware
 [Wiring Your Z Stepper Motors in Series](https://www.instructables.com/id/Wiring-Your-Z-Stepper-Motors-in-Series/)
 
 [Drakon Extruder](https://github.com/AxMod3DPrint/Drakon-Extruder)
 
+[Heat bed suppliers](http://griffinprinter.org/Griffin%20OS/index.php?topic=10.0)
+
 # Electronics
 [2x HP server PS for 24V](http://www.tjinguytech.com/my-projects/diy-24v-47a)
+
+[How big current I can commutate using D-sub connectors?](https://electronics.stackexchange.com/questions/84962/how-big-current-i-can-commutate-using-d-sub-connectors)
+
+[Wire Gauge and Current Limits Including Skin Depth and Strength](https://www.powerstream.com/Wire_Size.htm)
+
+[RBG LED Driver Board for Your 3D Printer](https://tinkeringcorner.xyz/rbg-led-driver-board-for-your-3d-printer/)
