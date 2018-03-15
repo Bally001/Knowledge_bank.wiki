@@ -6,6 +6,9 @@ A page of randomness and an attempt to declutter my mind...
 
 [Jamie's design documents](https://drive.google.com/drive/folders/1SqCj7KQ-UlGIHR8B5LMuD26327nj0QwP)
 
+# Calibration
+[Calculating flow rate for your 3D slicer](http://www.desiquintans.com/flowrate)
+
 # Marlin
 [Fan Control MKS Gen 1.4](http://forums.reprap.org/read.php?415,753506,753506)
 
@@ -24,6 +27,8 @@ A page of randomness and an attempt to declutter my mind...
 [Tom's TMC-2130 Guide](https://toms3d.org/2017/12/09/tmc2130-guide/)
 
 [Leadscrew Torque Calculator](https://www.daycounter.com/Calculators/Lead-Screw-Force-Torque-Calculator.phtml)
+
+[Replace PSU fan](http://www.wabbitwanch.net/blog/?p=1863)
 
 # Electronics
 [2x HP server PS for 24V](http://www.tjinguytech.com/my-projects/diy-24v-47a)
