@@ -21,6 +21,10 @@ A page of randomness and an attempt to declutter my mind...
 
 [Heat bed suppliers](http://griffinprinter.org/Griffin%20OS/index.php?topic=10.0)
 
+[Tom's TMC-2130 Guide](https://toms3d.org/2017/12/09/tmc2130-guide/)
+
+[Leadscrew Torque Calculator](https://www.daycounter.com/Calculators/Lead-Screw-Force-Torque-Calculator.phtml)
+
 # Electronics
 [2x HP server PS for 24V](http://www.tjinguytech.com/my-projects/diy-24v-47a)
 
@@ -29,3 +33,5 @@ A page of randomness and an attempt to declutter my mind...
 [Wire Gauge and Current Limits Including Skin Depth and Strength](https://www.powerstream.com/Wire_Size.htm)
 
 [RBG LED Driver Board for Your 3D Printer](https://tinkeringcorner.xyz/rbg-led-driver-board-for-your-3d-printer/)
+
+[SSR Primer](https://www.phidgets.com/docs/Solid_State_Relay_Primer)
